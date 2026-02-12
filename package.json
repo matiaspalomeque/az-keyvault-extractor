@@ -1,0 +1,14 @@
+{
+  "name": "keyvault-extractor",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --env-file=.env.dev main.ts --all -o exported_secrets_dev.txt"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.4.1",
+    "@azure/keyvault-secrets": "^4.8.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.3.9"
+  }
+}
